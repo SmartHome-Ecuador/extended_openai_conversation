@@ -52,8 +52,8 @@ Recrear un dashboard a partir de una imagen (captura, diseño o boceto):
      colores extraídos y los ajustes de `card-mod` necesarios.
    - Si se usan tarjetas de HACS, también una variante con tarjetas nativas.
 7. Indica con honestidad qué diferencias quedarán respecto a la imagen y por qué.
-8. Guarda la imagen de referencia, si no está ya, en `ha-config/referencias/` y cita su
-   ruta en un comentario al inicio del YAML.
+8. Cita la ruta de la imagen de referencia en un comentario al inicio del YAML. Si la imagen
+   no está en `ha-config/referencias/`, pide que la guarden ahí (tú no puedes copiar imágenes).
 
 Entrega:
 1. Un esquema de la estructura (vistas → secciones → tarjetas) en forma de árbol.
